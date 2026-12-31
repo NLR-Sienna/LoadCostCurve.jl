@@ -1,6 +1,6 @@
 # LoadCostCurve.jl
 
-The entrypoints can be found at the bottom of `psi.jl`. Generate a cost curve for an arbitrary system with `solve_cost_curve`, or for the RTS or EI with `preset_cost_curve_RTS` and `preset_cost_curve_EI` specifically.
+The entrypoints can be found at the bottom of `psi.jl`. Generate a cost curve for an arbitrary system with `solve_cost_curve`, or for the RTS or EI with `preset_cost_curve_RTS` and `preset_cost_curve_EI` respectively.
 
 ## License
 
